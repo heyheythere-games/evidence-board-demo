@@ -1,5 +1,7 @@
 # Evidence Board · Windows demo
 
+**[Get it on Fab](https://www.fab.com/listings/948540a5-b17f-46ff-8a0f-cbd7e7856da0)** · [Illustrated guide](https://heyheythere.com/docs/evidence-board/)
+
 Two short, single-player mysteries. Challenge Mara’s alibi in **The last ferry**,
 then match two clocks to trace a missing jewel in **The Ruby Moon**.
 
